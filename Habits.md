@@ -1,15 +1,4 @@
-Here’s a well-structured `habits.md` file for the **Habits** page of your **Habit Tracker Web App GitHub Wiki**:
 
----
-
-### ✅ `habits.md`
-
-```markdown
-# 📅 Managing Your Habits
-
-This page explains how to create, manage, and track your habits using the Habit Tracker Web App.
-
----
 
 ## ➕ Creating a Habit
 
