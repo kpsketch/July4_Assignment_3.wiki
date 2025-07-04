@@ -21,15 +21,13 @@ This wiki serves as a central hub for documentation, setup, and contribution gui
 
 Use the sidebar to explore:
 
-- [About](about.md): Learn more about the app
-- [Habits](habits.md): How to create, manage, and track your habits
-- [Contact](contact.md): Questions, feedback, or support
+- [About](about): Learn more about the app
+- [Habits](habits): How to create, manage, and track your habits
+- [Contact](contact): Questions, feedback, or support
 
 ---
 
-## 📸 Screenshot
 
-> *(Optional: Add an image in your repo's `/images` folder and link it here)*
 
-```markdown
-![Habit Tracker Screenshot](images/habit-tracker-screenshot.png)
+
+
