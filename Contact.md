@@ -8,9 +8,9 @@ Have questions, feedback, or ideas to improve the Habit Tracker Web App? We’d 
 
 For common questions about using the app, start with:
 
-- [Home](home.md)
-- [Habits Guide](habits.md)
-- [About Us](about.md)
+- [Home](home)
+- [Habits Guide](habits)
+- [About Us](about)
 
 ---
 
