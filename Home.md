@@ -2,8 +2,7 @@
 
 Welcome to the official wiki for the **Habit Tracker Web App** — a simple, clean, and powerful tool to help you build better habits, one day at a time.
 
-![alt text](DE600FC2-4FFC-4239-9EE8-4352A28F02F5.jpeg)
-
+![alt text](14FC6DB3-08BB-4AD7-AEF2-B0137DFC3272.jpeg)
 ---
 
 ## 🚀 What is This?
