@@ -4,4 +4,3 @@
 - [ℹ️ About](about)
 - [📅 Habits](habits)
 - [📬 Contact](contact)
-Sidebar 
